@@ -1,3 +1,5 @@
+> **Fork note (yello-corp):** branch `ruby4` is the published cld3 3.7.0 gem with only `required_ruby_version` relaxed to `>= 3.1.0`, so it installs on Ruby 4.0. Verified on Ruby 4.0.10. Upstream (akihikodaki/cld3-ruby) is archived.
+
 # cld3-ruby
 cld3-ruby is an interface of [Compact Language Detector v3 (CLD3)](https://github.com/google/cld3) for Ruby.
 

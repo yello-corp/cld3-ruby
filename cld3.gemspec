@@ -23,10 +23,9 @@ Gem::Specification.new do |gem|
   gem.homepage = "https://github.com/akihikodaki/cld3-ruby"
   gem.author = "Akihiko Odaki"
   gem.email = "akihiko.odaki@gmail.com"
-  gem.required_ruby_version = [ ">= 3.1.0", "< 3.5.0" ]
-  gem.add_development_dependency "rbs", "~> 3.6.0"
-  gem.add_development_dependency "rspec", "~> 3.13.0"
-  gem.add_development_dependency "steep", "~> 1.8.0"
+  # Fork note: the upstream repository was archived in 2025-11 with "< 3.5.0", which blocks Ruby 4.0.
+  # This branch is the published cld3 3.7.0 gem as-is; only this requirement is relaxed.
+  gem.required_ruby_version = ">= 3.1.0"
   gem.files = Dir[
     "LICENSE", "LICENSE_CLD3", "README.md", "Steepfile",
     "cld3.gemspec", "ext/**/*.c", "ext/**/*.cc", "ext/**/*.h",
